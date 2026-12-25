@@ -1,0 +1,10 @@
+# Generated outputs and environments
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+outputs/
+*.egg-info/
+.DS_Store
+# Full raw AF3 model archives are not tracked in this compact companion
+raw_models/

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "af3-slim"
+version = "0.1.0"
+description = "Domain-guided peptide-interface extraction from pre-extracted AF3 protein pairs; MSc thesis companion"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "biopython>=1.81", "pandas>=2.0", "pyyaml>=6.0"]
+
+[project.optional-dependencies]
+secondary_structure = ["pydssp"]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

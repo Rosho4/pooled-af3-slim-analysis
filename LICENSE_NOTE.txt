@@ -1,0 +1,1 @@
+Before publishing on GitHub, select a license for code you own and confirm that lab data, structures, and upstream outputs can be redistributed. No license is asserted for third-party materials in this prototype.

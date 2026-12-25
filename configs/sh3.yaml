@@ -1,0 +1,34 @@
+# Thesis SH3 v5 parameters (do not silently modify when reproducing results).
+family: SH3
+annotations: data/annotations/sh3_domains.tsv
+
+# Pairscore >800 is an UPSTREAM selection, not recomputed here.
+upstream:
+  pairscore_threshold: 800
+  comparison: strictly_greater
+  source: https://github.com/jurgjn/pooled-ppi-yeast
+
+interface:
+  atom_selection: non_hydrogen
+  distance_cutoff_angstrom: 5.0
+  contact_gap_residues: 2
+
+segments:
+  window_length: 11
+  anchor: median_contact
+  min_partner_contact_residues: 2
+  min_distinct_domain_contact_residues: 3
+
+filters:
+  min_contact_segment_plddt: 45.0
+  max_helix_strand_residues: 3
+  drop_sparse: true
+
+# Motifs are NOT used to extract segments (Group B; annotation only afterwards).
+motifs:
+  PxxP: 'P..P'
+  class_I_RKxxPxxP: '[RK]..P..P'
+  class_II_PxxPxRK: 'P..P.[RK]'
+
+reference:
+  pdb_id: 1SSH

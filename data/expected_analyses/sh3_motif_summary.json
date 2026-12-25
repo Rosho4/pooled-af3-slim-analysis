@@ -1,0 +1,14 @@
+{
+  "total_candidate_segments": 2580,
+  "motif_positive_segments": 318,
+  "motif_negative_segments": 2262,
+  "motif_positive_fraction": 0.12325581395348838,
+  "per_motif_match_counts": {
+    "PxxP": 318,
+    "class_I_RKxxPxxP": 33,
+    "class_II_PxxPxRK": 104
+  },
+  "distinct_model_ids": 2097,
+  "distinct_partner_proteins": 1344,
+  "distinct_domain_proteins": 23
+}

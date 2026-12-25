@@ -1,0 +1,198 @@
+{
+  "model_name": "p04051_p39743",
+  "input_file": "/cluster/project/beltrao/gmartire/results_sh3_pairs_af3_800/p39743/p04051_p39743.pdb",
+  "distance_cutoff_angstrom": 5.0,
+  "contact_gap_residues": 2,
+  "window_size": 11,
+  "plddt_cutoff": 45.0,
+  "min_partner_contacts": 2,
+  "min_sh3_contacts": 3,
+  "max_structured_residues_in_window": 3,
+  "structured_secondary_structure_codes": [
+    "E",
+    "H"
+  ],
+  "secondary_structure_table": "/cluster/project/beltrao/gmartire/secondary_structure_pydssp",
+  "allow_missing_secondary_structure": false,
+  "drop_sparse": true,
+  "protein_chain_mapping": {
+    "p04051": "A",
+    "p39743": "B"
+  },
+  "sh3_domain_analyses": [
+    {
+      "sh3_protein_id": "p39743",
+      "partner_protein_id": "p04051",
+      "sh3_chain_id": "B",
+      "partner_chain_id": "A",
+      "sh3_index": 1,
+      "sh3_label": "SH3",
+      "sh3_start": 421,
+      "sh3_end": 482,
+      "n_sh3_partner_contacts": 25,
+      "sh3_contact_residues": [
+        429,
+        430,
+        456,
+        457,
+        458,
+        473,
+        475,
+        476
+      ],
+      "partner_contact_residues": [
+        746,
+        828,
+        830,
+        833,
+        834,
+        835,
+        836,
+        837,
+        838,
+        839
+      ],
+      "mean_sh3_contact_plddt": 73.06375,
+      "candidate_segments": [
+        {
+          "contact_segment_start": 828,
+          "contact_segment_end": 830,
+          "anchor_residue": 828,
+          "anchor_min_distance_angstrom": 2.6164001011891216,
+          "window_size": 11,
+          "window_start": 823,
+          "window_end": 833,
+          "window_positions": [
+            823,
+            824,
+            825,
+            826,
+            827,
+            828,
+            829,
+            830,
+            831,
+            832,
+            833
+          ],
+          "window_sequence": "VPDGFQDRSLP",
+          "window_secondary_structure": [
+            "-",
+            "-",
+            "-",
+            "-",
+            "E",
+            "-",
+            "-",
+            "E",
+            "-",
+            "-",
+            "-"
+          ],
+          "n_structured_residues_in_window": 2,
+          "fraction_structured_residues_in_window": 0.18181818181818182,
+          "is_structured": false,
+          "structural_context_label": "Flexible/Unstructured",
+          "contacted_residues_in_segment": [
+            828,
+            830
+          ],
+          "contacted_residues_in_window": [
+            828,
+            830
+          ],
+          "n_contacted_residues_in_segment": 2,
+          "n_contacted_residues_in_window": 2,
+          "mean_window_plddt": 87.6109090909091,
+          "mean_contacted_residue_plddt": 87.18,
+          "mean_contacted_window_residue_plddt": 87.18,
+          "contact_density_in_window": 0.18181818181818182,
+          "pocket_fingerprint_sh3_residues": [
+            429,
+            430,
+            476
+          ],
+          "n_pocket_fingerprint_sh3_residues": 3,
+          "contact_support_label": "well_supported",
+          "quality_label": "High Confidence | well_supported | sparse_density | Flexible/Unstructured"
+        },
+        {
+          "contact_segment_start": 833,
+          "contact_segment_end": 839,
+          "anchor_residue": 836,
+          "anchor_min_distance_angstrom": 1.3146193741483236,
+          "window_size": 11,
+          "window_start": 831,
+          "window_end": 841,
+          "window_positions": [
+            831,
+            832,
+            833,
+            834,
+            835,
+            836,
+            837,
+            838,
+            839,
+            840,
+            841
+          ],
+          "window_sequence": "SLPHFPKNSKT",
+          "window_secondary_structure": [
+            "-",
+            "-",
+            "-",
+            "-",
+            "-",
+            "-",
+            "-",
+            "-",
+            "-",
+            "-",
+            "-"
+          ],
+          "n_structured_residues_in_window": 0,
+          "fraction_structured_residues_in_window": 0.0,
+          "is_structured": false,
+          "structural_context_label": "Flexible/Unstructured",
+          "contacted_residues_in_segment": [
+            833,
+            834,
+            835,
+            836,
+            837,
+            838,
+            839
+          ],
+          "contacted_residues_in_window": [
+            833,
+            834,
+            835,
+            836,
+            837,
+            838,
+            839
+          ],
+          "n_contacted_residues_in_segment": 7,
+          "n_contacted_residues_in_window": 7,
+          "mean_window_plddt": 87.56636363636363,
+          "mean_contacted_residue_plddt": 87.45,
+          "mean_contacted_window_residue_plddt": 87.45,
+          "contact_density_in_window": 0.6363636363636364,
+          "pocket_fingerprint_sh3_residues": [
+            429,
+            430,
+            457,
+            458,
+            473,
+            475,
+            476
+          ],
+          "n_pocket_fingerprint_sh3_residues": 7,
+          "contact_support_label": "well_supported",
+          "quality_label": "High Confidence | well_supported | dense_contacts | Flexible/Unstructured"
+        }
+      ]
+    }
+  ]
+}
